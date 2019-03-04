@@ -1,3 +1,5 @@
+Shelly är WiFi enheter som gör ditt hem smart. Det finns allt från inbyggnadspuckar, kontakter, lampor och temperatur sensorer. Prisvärt och enkelt att installera samtidigt som det är säkert att använda.
+
 ## Installera Shelly plugin for Tellstick
 
 För att installera Shelly plugin för Tellstick behöver du ladda ner filen på din dator.
