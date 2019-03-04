@@ -22,3 +22,5 @@ Nu är du färdig med installationen och enheterna ska även finnas i Telldus Li
 [Här finns mer information om Shelly plugin och hur man kan använda den från LUA skript.](https://github.com/StyraHem/tellstick-server-plugins/blob/master/shelly/README.md)
 
 Skicka gärna feedback m.m. till info@styrahem.se
+
+Shelly produkter går att köpa i Sverige hos; [Kjell & Company](https://www.kjell.com/se/sortiment/hem-kontor-fritid/smarta-hem/wi-fi/shelly), [StyraHem.se](https://www.styrahem.se/c/126/shelly) och [LOH Electronics](https://www.lohelectronics.se/hemautomation/wifi-1448)
