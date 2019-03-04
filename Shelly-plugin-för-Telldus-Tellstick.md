@@ -18,3 +18,5 @@ Gå in på den adressen med din webbläsare och logga in med dina uppgifter. Nam
 - Här kan du döpa (rename) om enheterna för att enklare känna igen dem.
 
 Nu är du färdig med installationen och enheterna ska även finnas i Telldus Live.
+
+[Här finns mer information om Shelly plugin och hur man kan använda den från LUA skript.](https://github.com/StyraHem/tellstick-server-plugins/blob/master/shelly/README.md)
