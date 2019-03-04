@@ -1,4 +1,4 @@
-# Installera Shelly plugin för Tellstick
+# Install Shelly plugin for Tellstick
 
 För att installera Shelly plugin för Tellstick behöver du dels ladda ner filen på din dator.
 
