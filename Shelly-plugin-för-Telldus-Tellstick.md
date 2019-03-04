@@ -24,3 +24,5 @@ Nu är du färdig med installationen och enheterna ska även finnas i Telldus Li
 Skicka gärna feedback m.m. till info@styrahem.se
 
 Shelly produkter går att köpa i Sverige hos; [Kjell & Company](https://www.kjell.com/se/sortiment/hem-kontor-fritid/smarta-hem/wi-fi/shelly), [StyraHem.se](https://www.styrahem.se/c/126/shelly) och [Loh Electronics](https://www.lohelectronics.se/hemautomation/wifi-1448)
+
+[[https://github.com/StyraHem/tellstick-server-plugins/blob/master/shelly/img/screencapture1.png]]
