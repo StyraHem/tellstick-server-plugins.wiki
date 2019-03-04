@@ -4,7 +4,7 @@ För att installera Shelly plugin för Tellstick behöver du ladda ner filen på
 
 [Shelly Plugin 0.0.7](https://github.com/StyraHem/tellstick-server-plugins/releases/download/0.0.7/Shelly-0.0.7.zip)
 
-Eftersom det fortfarande är en beta måste den installeras manuellt.
+Eftersom det är en beta måste den installeras manuellt.
 
 Du kan hitta ip-adressen till din Tellstick i mobil-appen (lokalt IP).
 
