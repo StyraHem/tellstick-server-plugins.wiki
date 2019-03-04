@@ -1,4 +1,4 @@
-# Install Shelly plugin for Tellstick
+## Installera Shelly plugin for Tellstick
 
 För att installera Shelly plugin för Tellstick behöver du dels ladda ner filen på din dator.
 
@@ -10,3 +10,11 @@ Du kan hitta ip-adressen till din Tellstick i mobil-appen (lokalt IP).
 
 Gå in på den adressen med din webbläsare och logga in med dina uppgifter. Namn och lösenord är samma som du har på Telldus Live.
 
+- Välj Plugins (beta) i menyn till vänster.
+- Klicka på knappen "Manual upload" uppe i vänstra hörnet.
+- Välj filen som du laddade ner tidigare.
+- Ibland måste Tellsticken startas om, det finns en knapp för det högst upp.
+- Nu har du fått en ny meny till vänster som heter Shelly. Där ska alla dina Shelly-enheter automatiskt synas.
+- Här kan du döpa (rename) om enheterna för att enklare känna igen dem.
+
+Nu är du färdig med installationen och enheterna ska även finnas i Telldus Live.
