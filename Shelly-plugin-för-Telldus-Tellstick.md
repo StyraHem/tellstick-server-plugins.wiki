@@ -1,6 +1,6 @@
 ## Installera Shelly plugin for Tellstick
 
-För att installera Shelly plugin för Tellstick behöver du dels ladda ner filen på din dator.
+För att installera Shelly plugin för Tellstick behöver du ladda ner filen på din dator.
 
 [Shelly Plugin 0.0.7](https://github.com/StyraHem/tellstick-server-plugins/releases/download/0.0.7/Shelly-0.0.7.zip)
 
