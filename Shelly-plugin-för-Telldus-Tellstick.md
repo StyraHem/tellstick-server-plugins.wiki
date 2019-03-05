@@ -2,7 +2,6 @@ Shelly är WiFi enheter som gör ditt hem smart. Det finns allt från inbyggnads
 
 Shelly produkter köper du hos; [Kjell & Company](https://www.kjell.com/se/sortiment/hem-kontor-fritid/smarta-hem/wi-fi/shelly), [StyraHem.se](https://www.styrahem.se/c/126/shelly) och [Loh Electronics](https://www.lohelectronics.se/hemautomation/wifi-1448)!
 
-
 ## Installera Shelly plugin for Tellstick
 
 För att installera Shelly plugin för Tellstick behöver du ladda ner filen på din dator.
@@ -11,7 +10,7 @@ För att installera Shelly plugin för Tellstick behöver du ladda ner filen på
 
 Eftersom det är en beta måste den installeras manuellt.
 
-Du kan hitta ip-adressen till din Tellstick i mobil-appen (lokalt IP).
+Du kan hitta ip-adressen till din Tellstick i mobil-appen (lokalt IP). Ibland kommer inte ip-adressen upp i applikationen då måste du hitta den i din DHCP server som ofta kör på din router.
 
 Gå in på den adressen med din webbläsare och logga in med dina uppgifter. Namn och lösenord är samma som du har på Telldus Live.
 
