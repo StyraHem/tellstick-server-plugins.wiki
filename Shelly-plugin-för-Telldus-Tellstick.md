@@ -10,7 +10,10 @@ För att installera Shelly plugin för Tellstick behöver du ladda ner filen på
 
 Eftersom det är en beta måste den installeras manuellt.
 
-Du kan hitta ip-adressen till din Tellstick i mobil-appen (lokalt IP). Ibland kommer inte ip-adressen upp i applikationen då måste du hitta den i din DHCP server som ofta kör på din router.
+Nu måste du ta reda på ip-adressen till din Tellstick.
+- Du kan hitta ip-adressen till din Tellstick i mobil-appen (lokalt IP). 
+- Använda en appen Fing (Android/iOS). Den skannar av ditt nätverk och du hittar den som Telldus Technologies.
+- Titta efter adressen på din DHCP server.
 
 Gå in på den adressen med din webbläsare och logga in med dina uppgifter. Namn och lösenord är samma som du har på Telldus Live.
 
