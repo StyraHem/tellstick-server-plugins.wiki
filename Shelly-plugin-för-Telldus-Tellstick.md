@@ -6,7 +6,7 @@ Shelly produkter köper du hos; [Kjell & Company](https://www.kjell.com/se/sorti
 
 För att installera Shelly plugin för Tellstick behöver du ladda ner filen på din dator.
 
-[Shelly Plugin 0.0.7](https://github.com/StyraHem/tellstick-server-plugins/releases/download/0.0.7/Shelly-0.0.7.zip)
+[Shelly Plugin 0.0.21](https://github.com/StyraHem/tellstick-server-plugins/releases/download/0.0.21/Shelly-0.0.21.zip)
 
 Eftersom det är en beta måste den installeras manuellt.
 
