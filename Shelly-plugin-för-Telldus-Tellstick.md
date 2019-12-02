@@ -8,7 +8,7 @@ Din Tellstick måste köra version 1.3.1. I skrivande stund (2019-11-23) finns d
 
 För att installera Shelly plugin för Tellstick behöver du ladda ner filen på din dator.
 
-[Download Shelly Plugin](https://github.com/StyraHem/tellstick-server-plugins/releases)
+[Download Shelly Plugin 0.1.0 beta 1](https://github.com/StyraHem/tellstick-server-plugins/releases/download/0.1.1-beta.1/Shelly-0.1.0b1.zip)
 
 Eftersom det är en beta måste den installeras manuellt.
 
