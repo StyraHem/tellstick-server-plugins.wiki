@@ -2,9 +2,11 @@ Shelly är WiFi enheter som gör ditt hem smart. Det finns allt från inbyggnads
 
 Shelly produkter köper du hos; [Kjell & Company](https://www.kjell.com/se/sortiment/hem-kontor-fritid/smarta-hem/wi-fi/shelly), [StyraHem.se](https://www.styrahem.se/c/126/shelly), m.nu, Dustin och [Loh Electronics](https://www.lohelectronics.se/hemautomation/wifi-1448) med fler.
 
+Nuvarande plugin fungerar inte med firmware 1.8.x och senare. En ny version är på väg.
+
 ## Installera Shelly plugin for Tellstick
 
-Din Tellstick måste köra version 1.3.1. I skrivande stund (2019-11-23) finns denna version endast i beta.  För att installera den måste du ställa om din Tellstick till att köra beta versionen. Det gör du under settings på din lokala Tellstick.
+Din Tellstick måste köra version 1.3.1 eller senare.
 
 För att installera Shelly plugin för Tellstick behöver du ladda ner filen på din dator.
 
