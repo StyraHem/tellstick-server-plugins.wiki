@@ -2,6 +2,8 @@ Shelly är WiFi enheter som gör ditt hem smart. Det finns allt från inbyggnads
 
 Shelly produkter köper du hos; [NetOnNet](https://www.netonnet.se/search?query=Shelly), [StyraHem.se](https://www.styrahem.se/c/126/shelly) med fler.
 
+[<img src="https://www.styrahem.se/Themes/nopClassic/Content/images/styrahem.png?v=1">]([http://google.com.au/](https://www.styrahem.se/c/126/shelly))
+
 Mer information finns på engelska här:
 https://github.com/StyraHem/tellstick-server-plugins/blob/master/shelly/README.md
 
