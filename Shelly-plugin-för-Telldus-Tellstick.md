@@ -1,6 +1,6 @@
 Shelly är WiFi enheter som gör ditt hem smart. Det finns allt från inbyggnadspuckar, kontakter, lampor och sensorer (temp/luftfuktighet). Prisvärt och enkelt att installera samtidigt som det är dubbelriktad kommunikation för säker styrning.
 
-Shelly produkter köper du hos; [NetOnNet](https://www.netonnet.se/search?query=Shelly), [StyraHem.se](https://www.styrahem.se/c/126/shelly) med fler.
+Shelly produkter köper du hos [StyraHem.se](https://www.styrahem.se/c/126/shelly).
 
 [<img src="https://www.styrahem.se/Themes/nopClassic/Content/images/styrahem.png?v=1">]([http://google.com.au/](https://www.styrahem.se/c/126/shelly))
 
